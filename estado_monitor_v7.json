@@ -2024,7 +2024,7 @@
     },
     "2026-11-28": {
      "min": "753.93",
-     "max": "753.93"
+     "max": "762.06"
     }
    }
   },
@@ -51058,7 +51058,7 @@
   "github": "2026-11-28"
  },
  "last_scan": {
-  "utc": "2026-11-28T23:36:17+00:00",
+  "utc": "2026-11-29T00:38:22+00:00",
   "complete": true,
   "catalogs": [
    {
@@ -51090,11 +51090,11 @@
     "closed": true
    }
   ],
-  "products": 384,
+  "products": 383,
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-11-28T23:36:17+00:00",
+ "last_complete_catalog_utc": "2026-11-29T00:38:22+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
@@ -51351,7 +51351,6 @@
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-en-el-deporte/9788490651438/p/46979213",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-el-planeta/9788490652008/p/47387589",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-la-ciencia/9788490654330/p/50151564",
-   "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-la-libertad-de-expresion/9788490653081/p/48181948",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-la-tolerancia/9788490652374/p/47808054",
    "https://www.buscalibre.com.mx/libro-petit-gran-alan-turing/9788490657447/p/53195930",
    "https://www.buscalibre.com.mx/libro-petit-gran-bob-dylan/9788490656532/p/52458800",
