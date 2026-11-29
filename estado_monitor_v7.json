@@ -35893,6 +35893,10 @@
     "2026-11-28": {
      "min": "512.53",
      "max": "512.53"
+    },
+    "2026-11-29": {
+     "min": "512.53",
+     "max": "512.53"
     }
    }
   },
@@ -52586,7 +52590,7 @@
   "github": "2026-11-29"
  },
  "last_scan": {
-  "utc": "2026-11-29T06:33:49+00:00",
+  "utc": "2026-11-29T07:40:37+00:00",
   "complete": true,
   "catalogs": [
    {
@@ -52618,11 +52622,11 @@
     "closed": true
    }
   ],
-  "products": 383,
+  "products": 382,
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-11-29T06:33:49+00:00",
+ "last_complete_catalog_utc": "2026-11-29T07:40:37+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
@@ -52783,7 +52787,6 @@
    "https://www.buscalibre.com.mx/libro-las-alas-de-la-paloma/9788490651704/p/47247856",
    "https://www.buscalibre.com.mx/libro-las-cartas-de-chawton/9788490656020/p/51998549",
    "https://www.buscalibre.com.mx/libro-las-confesiones-del-senor-harrison/9788490654187/p/50025512",
-   "https://www.buscalibre.com.mx/libro-lejos-del-mundanal-ruido/9788484281559/p/6130741",
    "https://www.buscalibre.com.mx/libro-linus-i-les-estacions-infantil-ilustrado/9788490651810/p/47310651",
    "https://www.buscalibre.com.mx/libro-linus-y-las-estaciones/9788490651803/p/47292652",
    "https://www.buscalibre.com.mx/libro-lo-mas-selecto-cuentos-y-nouvelles/9788484282723/p/3326249",
@@ -52923,6 +52926,7 @@
    "https://www.buscalibre.com.mx/libro-petita-gran-mary-shelley/9788490656044/p/52023543",
    "https://www.buscalibre.com.mx/libro-petita-gran-pina-bausch/9788490657980/p/53599224",
    "https://www.buscalibre.com.mx/libro-petita-gran-rosa-parks-28/9788490655696/p/51622326",
+   "https://www.buscalibre.com.mx/libro-petita-gran-rosalind-franklin/9788490658598/p/54044928",
    "https://www.buscalibre.com.mx/libro-petita-gran-simone-de-beauvoir-catalan/9788490654859/p/50657615",
    "https://www.buscalibre.com.mx/libro-petita-gran-taylor-swift/9788411781596/p/64060226",
    "https://www.buscalibre.com.mx/libro-petita-gran-vivienne-westwood/9788490656112/p/51998545",
