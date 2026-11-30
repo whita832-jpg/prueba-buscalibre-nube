@@ -672,7 +672,7 @@
     },
     "2026-11-30": {
      "min": "803.26",
-     "max": "852.00"
+     "max": "2775.68"
     }
    }
   },
@@ -1071,6 +1071,10 @@
      "max": "1347.89"
     },
     "2026-11-29": {
+     "min": "1347.89",
+     "max": "1347.89"
+    },
+    "2026-11-30": {
      "min": "1347.89",
      "max": "1347.89"
     }
@@ -1472,7 +1476,7 @@
     },
     "2026-11-30": {
      "min": "798.32",
-     "max": "798.32"
+     "max": "807.32"
     }
    }
   },
@@ -2188,7 +2192,7 @@
     },
     "2026-11-30": {
      "min": "753.93",
-     "max": "753.93"
+     "max": "762.06"
     }
    }
   },
@@ -42352,7 +42356,7 @@
     },
     "2026-11-30": {
      "min": "414.31",
-     "max": "414.31"
+     "max": "607.99"
     }
    }
   },
@@ -54126,7 +54130,7 @@
   "github": "2026-11-30"
  },
  "last_scan": {
-  "utc": "2026-11-30T14:40:48+00:00",
+  "utc": "2026-11-30T16:17:10+00:00",
   "complete": true,
   "catalogs": [
    {
@@ -54158,11 +54162,11 @@
     "closed": true
    }
   ],
-  "products": 381,
+  "products": 382,
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-11-30T14:40:48+00:00",
+ "last_complete_catalog_utc": "2026-11-30T16:17:10+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
@@ -54206,6 +54210,7 @@
    "https://www.buscalibre.com.mx/libro-cuentos-de-tatuajes-una-antologia-de-tinta-clviii-alba-clasica/9788490658017/p/53606636",
    "https://www.buscalibre.com.mx/libro-cuentos-del-lejano-oeste/9788490653524/p/48975640",
    "https://www.buscalibre.com.mx/libro-cuentos-goticos-completos-1880-1922/9788490657232/p/53045588",
+   "https://www.buscalibre.com.mx/libro-cuentos/9788484282198/p/3007099",
    "https://www.buscalibre.com.mx/libro-cuina-per-a-fills-emancipats/9788484282556/p/3312980",
    "https://www.buscalibre.com.mx/libro-cultura-quien-paga-gestion-infraestructura-y-audiencias-en-el-modelo-chileno-de-desarrollo-cultural/9788490650394/p/46303303",
    "https://www.buscalibre.com.mx/libro-cumbres-borrascosas/9788490654545/p/50148411",
@@ -54394,7 +54399,6 @@
    "https://www.buscalibre.com.mx/libro-pequena-grande-teresa-de-calcuta/9788490654651/p/50591660",
    "https://www.buscalibre.com.mx/libro-pequena-grande-vivienne-westwood/9788490656105/p/51998546",
    "https://www.buscalibre.com.mx/libro-pequena-y-grande-frida-kahlo/9788490650813/p/46458130",
-   "https://www.buscalibre.com.mx/libro-pequeno-grande-alan-turing/9788490657430/p/53194888",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-bob-dylan/9788490656525/p/52489332",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-bruce-lee/9788490655979/p/52140437",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-david-attenborough/9788490656846/p/52972608",
