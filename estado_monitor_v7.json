@@ -17595,7 +17595,7 @@
      "max": "2043.06"
     },
     "2026-11-30": {
-     "min": "2043.06",
+     "min": "2028.55",
      "max": "2043.06"
     }
    }
@@ -23007,7 +23007,7 @@
      "max": "643.09"
     },
     "2026-11-30": {
-     "min": "643.09",
+     "min": "636.71",
      "max": "643.09"
     }
    }
@@ -32672,7 +32672,7 @@
     },
     "2026-11-30": {
      "min": "1052.20",
-     "max": "1052.20"
+     "max": "1052.49"
     }
    }
   },
@@ -34431,7 +34431,7 @@
      "max": "534.87"
     },
     "2026-11-30": {
-     "min": "534.87",
+     "min": "517.17",
      "max": "534.87"
     }
    }
@@ -53888,7 +53888,7 @@
     },
     "2026-11-30": {
      "min": "2029.42",
-     "max": "2029.42"
+     "max": "2041.03"
     }
    }
   },
@@ -53971,7 +53971,7 @@
      "max": "702.57"
     },
     "2026-11-30": {
-     "min": "702.57",
+     "min": "686.04",
      "max": "702.57"
     }
    }
@@ -54126,7 +54126,7 @@
   "github": "2026-11-30"
  },
  "last_scan": {
-  "utc": "2026-11-30T11:53:05+00:00",
+  "utc": "2026-11-30T12:40:17+00:00",
   "complete": true,
   "catalogs": [
    {
@@ -54158,11 +54158,11 @@
     "closed": true
    }
   ],
-  "products": 382,
+  "products": 381,
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-11-30T11:53:05+00:00",
+ "last_complete_catalog_utc": "2026-11-30T12:40:17+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
@@ -54413,11 +54413,11 @@
    "https://www.buscalibre.com.mx/libro-pequeno-grande-salvador-dali/9788411780735/p/57031303",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-stephen-hawking/9788490654828/p/50752856",
    "https://www.buscalibre.com.mx/libro-pequeno/9788411781978/p/64612114",
+   "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-contra-la-discriminacion/9788490651421/p/46979209",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-en-el-arte/9788490656860/p/53003315",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-en-el-deporte/9788490651438/p/46979213",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-el-planeta/9788490652008/p/47387589",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-la-ciencia/9788490654330/p/50151564",
-   "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-la-libertad-de-expresion/9788490653081/p/48181948",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-la-tolerancia/9788490652374/p/47808054",
    "https://www.buscalibre.com.mx/libro-petit-gran-alan-turing/9788490657447/p/53195930",
    "https://www.buscalibre.com.mx/libro-petit-gran-bob-dylan/9788490656532/p/52458800",
@@ -54539,7 +54539,6 @@
    "https://www.buscalibre.com.mx/libro-la-carne-la-muerte-y-el-diablo-en-la-literatura-romantica/9788493065751/p/1027776",
    "https://www.buscalibre.com.mx/libro-las-confesiones-de-un-italiano/9788496834804/p/2393644",
    "https://www.buscalibre.com.mx/libro-los-demonios-segun-la-cronica-del-jefe-de-estacion-geyrenhoff/9788496834705/p/2911448",
-   "https://www.buscalibre.com.mx/libro-los-ensayos/9788496834170/p/2517890",
    "https://www.buscalibre.com.mx/libro-los-relatos-del-padre-brown/9788496834897/p/2393651",
    "https://www.buscalibre.com.mx/libro-manuscrito-encontrado-en-zaragoza/9788492649266/p/3023626",
    "https://www.buscalibre.com.mx/libro-memorias-de-ultratumba-estuche-2-vols/9788496136878/p/14871140",
