@@ -671,7 +671,7 @@
      "max": "852.00"
     },
     "2026-11-30": {
-     "min": "852.00",
+     "min": "803.26",
      "max": "852.00"
     }
    }
@@ -3077,6 +3077,10 @@
     "2026-11-19": {
      "min": "991.37",
      "max": "991.37"
+    },
+    "2026-11-30": {
+     "min": "871.44",
+     "max": "871.44"
     }
    }
   },
@@ -3807,7 +3811,7 @@
      "max": "3654.54"
     },
     "2026-11-30": {
-     "min": "3654.54",
+     "min": "998.53",
      "max": "3654.54"
     }
    }
@@ -54122,7 +54126,7 @@
   "github": "2026-11-30"
  },
  "last_scan": {
-  "utc": "2026-11-30T06:40:55+00:00",
+  "utc": "2026-11-30T07:38:55+00:00",
   "complete": true,
   "catalogs": [
    {
@@ -54154,11 +54158,11 @@
     "closed": true
    }
   ],
-  "products": 382,
+  "products": 383,
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-11-30T06:40:55+00:00",
+ "last_complete_catalog_utc": "2026-11-30T07:38:55+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
@@ -54476,6 +54480,7 @@
    "https://www.buscalibre.com.mx/libro-relatos-de-musica-y-musicos/9788490654347/p/50151565",
    "https://www.buscalibre.com.mx/libro-relatos-de-sevastopol/9788484288978/p/34312972",
    "https://www.buscalibre.com.mx/libro-relatos-del-mar/9788490650011/p/42082497",
+   "https://www.buscalibre.com.mx/libro-relatos/9788484283027/p/3376283",
    "https://www.buscalibre.com.mx/libro-rojo-y-negro/9788490650370/p/46304584",
    "https://www.buscalibre.com.mx/libro-rolf-flor-a-londres-infantil-ilustrado/9788490651582/p/46979220",
    "https://www.buscalibre.com.mx/libro-rolf-flor-en-el-amazonas/9788490654217/p/50025513",
