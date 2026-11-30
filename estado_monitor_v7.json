@@ -95,7 +95,7 @@
      "max": "952.05"
     },
     "2026-11-30": {
-     "min": "952.05",
+     "min": "837.90",
      "max": "952.05"
     }
    }
@@ -471,7 +471,7 @@
      "max": "887.91"
     },
     "2026-11-30": {
-     "min": "887.91",
+     "min": "837.90",
      "max": "887.91"
     }
    }
@@ -1575,7 +1575,7 @@
      "max": "502.69"
     },
     "2026-11-30": {
-     "min": "502.69",
+     "min": "389.00",
      "max": "502.69"
     }
    }
@@ -54130,17 +54130,15 @@
   "github": "2026-11-30"
  },
  "last_scan": {
-  "utc": "2026-11-30T18:18:21+00:00",
-  "complete": false,
+  "utc": "2026-11-30T18:40:11+00:00",
+  "complete": true,
   "catalogs": [
    {
     "name": "Alba",
     "pages_complete": 7,
     "partial": [],
-    "failed": [
-     8
-    ],
-    "closed": false
+    "failed": [],
+    "closed": true
    },
    {
     "name": "Alba Editorial",
@@ -54168,7 +54166,7 @@
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-11-30T16:39:20+00:00",
+ "last_complete_catalog_utc": "2026-11-30T18:40:11+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
@@ -54255,7 +54253,6 @@
    "https://www.buscalibre.com.mx/libro-el-misterio-de-notting-hill/9788490651100/p/46551347",
    "https://www.buscalibre.com.mx/libro-el-origen-de-las-especies-tapa-dura/9788495921673/p/54473220",
    "https://www.buscalibre.com.mx/libro-el-pequeno-circo-de-asno-y-camello/9788490651759/p/47256219",
-   "https://www.buscalibre.com.mx/libro-el-pequeno-dombey-y-otras-adaptaciones-de-novelas-para-leer-en-publico/9788490656952/p/52803145",
    "https://www.buscalibre.com.mx/libro-el-profeta/9788492143108/p/50596232",
    "https://www.buscalibre.com.mx/libro-el-puente-de-alexander/9788490655252/p/51433944",
    "https://www.buscalibre.com.mx/libro-el-quadre-infantil-ilustrado/9788490653470/p/48975636",
@@ -54401,6 +54398,7 @@
    "https://www.buscalibre.com.mx/libro-pequena-grande-teresa-de-calcuta/9788490654651/p/50591660",
    "https://www.buscalibre.com.mx/libro-pequena-grande-vivienne-westwood/9788490656105/p/51998546",
    "https://www.buscalibre.com.mx/libro-pequena-y-grande-frida-kahlo/9788490650813/p/46458130",
+   "https://www.buscalibre.com.mx/libro-pequeno-grande-alan-turing/9788490657430/p/53194888",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-bob-dylan/9788490656525/p/52489332",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-bruce-lee/9788490655979/p/52140437",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-david-attenborough/9788490656846/p/52972608",
