@@ -52594,7 +52594,7 @@
   "github": "2026-11-29"
  },
  "last_scan": {
-  "utc": "2026-11-29T23:38:42+00:00",
+  "utc": "2026-11-30T00:39:06+00:00",
   "complete": true,
   "catalogs": [
    {
@@ -52626,11 +52626,11 @@
     "closed": true
    }
   ],
-  "products": 383,
+  "products": 382,
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-11-29T23:38:42+00:00",
+ "last_complete_catalog_utc": "2026-11-30T00:39:06+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
@@ -52674,7 +52674,6 @@
    "https://www.buscalibre.com.mx/libro-cuentos-de-tatuajes-una-antologia-de-tinta-clviii-alba-clasica/9788490658017/p/53606636",
    "https://www.buscalibre.com.mx/libro-cuentos-del-lejano-oeste/9788490653524/p/48975640",
    "https://www.buscalibre.com.mx/libro-cuentos-goticos-completos-1880-1922/9788490657232/p/53045588",
-   "https://www.buscalibre.com.mx/libro-cuentos/9788484282198/p/3007099",
    "https://www.buscalibre.com.mx/libro-cuina-per-a-fills-emancipats/9788484282556/p/3312980",
    "https://www.buscalibre.com.mx/libro-cultura-quien-paga-gestion-infraestructura-y-audiencias-en-el-modelo-chileno-de-desarrollo-cultural/9788490650394/p/46303303",
    "https://www.buscalibre.com.mx/libro-cumbres-borrascosas/9788490654545/p/50148411",
@@ -52718,7 +52717,6 @@
    "https://www.buscalibre.com.mx/libro-el-origen-de-las-especies-tapa-dura/9788495921673/p/54473220",
    "https://www.buscalibre.com.mx/libro-el-pequeno-circo-de-asno-y-camello/9788490651759/p/47256219",
    "https://www.buscalibre.com.mx/libro-el-pequeno-dombey-y-otras-adaptaciones-de-novelas-para-leer-en-publico/9788490656952/p/52803145",
-   "https://www.buscalibre.com.mx/libro-el-profeta/9788492143108/p/50596232",
    "https://www.buscalibre.com.mx/libro-el-puente-de-alexander/9788490655252/p/51433944",
    "https://www.buscalibre.com.mx/libro-el-quadre-infantil-ilustrado/9788490653470/p/48975636",
    "https://www.buscalibre.com.mx/libro-el-vent-de-marc/9788490653982/p/49893166",
@@ -52972,6 +52970,7 @@
    "https://www.buscalibre.com.mx/libro-un-heroe-de-nuestro-tiempo/9788490650387/p/46302981",
    "https://www.buscalibre.com.mx/libro-un-monstre/9788484289746/p/38285946",
    "https://www.buscalibre.com.mx/libro-un-monstruo/9788484289678/p/38285945",
+   "https://www.buscalibre.com.mx/libro-veronica/9788490654682/p/50591666",
    "https://www.buscalibre.com.mx/libro-veronica/9788490654699/p/50647956",
    "https://www.buscalibre.com.mx/libro-viaje-a-traves-de-la-moda/9788490658215/p/53697779",
    "https://www.buscalibre.com.mx/libro-viajeros/9788490656815/p/52901813",
