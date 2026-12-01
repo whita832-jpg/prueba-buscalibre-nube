@@ -1012,7 +1012,7 @@
     },
     "2026-12-01": {
      "min": "1600.00",
-     "max": "1600.00"
+     "max": "1924.87"
     }
    }
   },
@@ -39388,7 +39388,7 @@
     },
     "2026-12-01": {
      "min": "512.53",
-     "max": "512.53"
+     "max": "517.17"
     }
    }
   },
@@ -55662,17 +55662,15 @@
   "github": "2026-12-01"
  },
  "last_scan": {
-  "utc": "2026-12-01T22:20:12+00:00",
-  "complete": false,
+  "utc": "2026-12-01T22:35:38+00:00",
+  "complete": true,
   "catalogs": [
    {
     "name": "Alba",
     "pages_complete": 7,
     "partial": [],
-    "failed": [
-     8
-    ],
-    "closed": false
+    "failed": [],
+    "closed": true
    },
    {
     "name": "Alba Editorial",
@@ -55700,7 +55698,7 @@
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-12-01T18:23:24+00:00",
+ "last_complete_catalog_utc": "2026-12-01T22:35:38+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
@@ -55744,7 +55742,6 @@
    "https://www.buscalibre.com.mx/libro-cuentos-de-tatuajes-una-antologia-de-tinta-clviii-alba-clasica/9788490658017/p/53606636",
    "https://www.buscalibre.com.mx/libro-cuentos-del-lejano-oeste/9788490653524/p/48975640",
    "https://www.buscalibre.com.mx/libro-cuentos-goticos-completos-1880-1922/9788490657232/p/53045588",
-   "https://www.buscalibre.com.mx/libro-cuentos/9788484282198/p/3007099",
    "https://www.buscalibre.com.mx/libro-cuina-per-a-fills-emancipats/9788484282556/p/3312980",
    "https://www.buscalibre.com.mx/libro-cultura-quien-paga-gestion-infraestructura-y-audiencias-en-el-modelo-chileno-de-desarrollo-cultural/9788490650394/p/46303303",
    "https://www.buscalibre.com.mx/libro-cumbres-borrascosas/9788490654545/p/50148411",
@@ -55947,6 +55944,7 @@
    "https://www.buscalibre.com.mx/libro-pequeno-grande-martin-luther-king/9788490656396/p/52325647",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-muhammad-ali/9788490654804/p/50752858",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-pablo-picasso-44-pequena-grande/9788490658543/p/53951314",
+   "https://www.buscalibre.com.mx/libro-pequeno-grande-pele/9788490659922/p/54633605",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-rafa-nadal/9788411780247/p/55728392",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-rudolf-nureiev-27/9788490655702/p/51622323",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-salvador-dali/9788411780735/p/57031303",
