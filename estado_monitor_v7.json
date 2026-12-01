@@ -55662,7 +55662,7 @@
   "github": "2026-12-01"
  },
  "last_scan": {
-  "utc": "2026-12-01T21:18:26+00:00",
+  "utc": "2026-12-01T22:20:12+00:00",
   "complete": false,
   "catalogs": [
    {
@@ -55696,7 +55696,7 @@
     "closed": true
    }
   ],
-  "products": 383,
+  "products": 382,
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
