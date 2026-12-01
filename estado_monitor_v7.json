@@ -43824,7 +43824,7 @@
     },
     "2026-12-01": {
      "min": "628.59",
-     "max": "628.59"
+     "max": "634.97"
     }
    }
   },
@@ -45912,7 +45912,7 @@
     },
     "2026-12-01": {
      "min": "913.04",
-     "max": "913.04"
+     "max": "959.89"
     }
    }
   },
@@ -55658,17 +55658,15 @@
   "github": "2026-12-01"
  },
  "last_scan": {
-  "utc": "2026-12-01T10:07:33+00:00",
-  "complete": false,
+  "utc": "2026-12-01T11:11:41+00:00",
+  "complete": true,
   "catalogs": [
    {
     "name": "Alba",
     "pages_complete": 7,
     "partial": [],
-    "failed": [
-     8
-    ],
-    "closed": false
+    "failed": [],
+    "closed": true
    },
    {
     "name": "Alba Editorial",
@@ -55696,7 +55694,7 @@
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-12-01T09:17:46+00:00",
+ "last_complete_catalog_utc": "2026-12-01T11:11:41+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
@@ -56028,6 +56026,7 @@
    "https://www.buscalibre.com.mx/libro-sin-trama-y-sin-final-99-consejos-para-escritores/9788490659328/p/54331679",
    "https://www.buscalibre.com.mx/libro-su-excelencia-eugene-rougon/9788411780636/p/57029925",
    "https://www.buscalibre.com.mx/libro-tareas-domesticas-para-emancipados/9788484281986/p/1827855",
+   "https://www.buscalibre.com.mx/libro-tenemos-un-huerto/9788490658666/p/54093178",
    "https://www.buscalibre.com.mx/libro-tenim-un-hort/9788490658673/p/54104824",
    "https://www.buscalibre.com.mx/libro-teresa-de-calcuta/9788490654668/p/50655303",
    "https://www.buscalibre.com.mx/libro-tess-de-los-d-urberville/9788490653425/p/48975634",
