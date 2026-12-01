@@ -55662,15 +55662,17 @@
   "github": "2026-12-01"
  },
  "last_scan": {
-  "utc": "2026-12-01T18:23:24+00:00",
-  "complete": true,
+  "utc": "2026-12-01T18:39:34+00:00",
+  "complete": false,
   "catalogs": [
    {
     "name": "Alba",
     "pages_complete": 7,
     "partial": [],
-    "failed": [],
-    "closed": true
+    "failed": [
+     8
+    ],
+    "closed": false
    },
    {
     "name": "Alba Editorial",
