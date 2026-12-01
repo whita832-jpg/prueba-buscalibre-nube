@@ -100,7 +100,7 @@
     },
     "2026-12-01": {
      "min": "837.90",
-     "max": "837.90"
+     "max": "888.09"
     }
    }
   },
@@ -203,7 +203,7 @@
      "max": "750.81"
     },
     "2026-12-01": {
-     "min": "750.81",
+     "min": "675.51",
      "max": "750.81"
     }
    }
@@ -385,6 +385,10 @@
     "2026-11-26": {
      "min": "570.00",
      "max": "570.00"
+    },
+    "2026-12-01": {
+     "min": "566.39",
+     "max": "566.39"
     }
    }
   },
@@ -487,7 +491,7 @@
      "max": "887.91"
     },
     "2026-12-01": {
-     "min": "837.90",
+     "min": "781.80",
      "max": "837.90"
     }
    }
@@ -799,7 +803,7 @@
      "max": "538.13"
     },
     "2026-12-01": {
-     "min": "538.13",
+     "min": "454.15",
      "max": "538.13"
     }
    }
@@ -903,7 +907,7 @@
      "max": "435.00"
     },
     "2026-12-01": {
-     "min": "435.00",
+     "min": "427.50",
      "max": "435.00"
     }
    }
@@ -1427,7 +1431,7 @@
      "max": "999.20"
     },
     "2026-12-01": {
-     "min": "999.20",
+     "min": "888.09",
      "max": "999.20"
     }
    }
@@ -1531,7 +1535,7 @@
      "max": "807.32"
     },
     "2026-12-01": {
-     "min": "807.32",
+     "min": "675.51",
      "max": "807.32"
     }
    }
@@ -1955,7 +1959,7 @@
      "max": "1722.82"
     },
     "2026-12-01": {
-     "min": "1722.82",
+     "min": "807.32",
      "max": "1722.82"
     }
    }
@@ -2275,7 +2279,7 @@
      "max": "762.06"
     },
     "2026-12-01": {
-     "min": "762.06",
+     "min": "631.29",
      "max": "762.06"
     }
    }
@@ -3959,7 +3963,7 @@
      "max": "3654.54"
     },
     "2026-12-01": {
-     "min": "3654.54",
+     "min": "943.40",
      "max": "3654.54"
     }
    }
@@ -45536,7 +45540,7 @@
     },
     "2026-12-01": {
      "min": "1768.29",
-     "max": "1768.29"
+     "max": "1768.58"
     }
    }
   },
@@ -55658,17 +55662,15 @@
   "github": "2026-12-01"
  },
  "last_scan": {
-  "utc": "2026-12-01T17:34:55+00:00",
-  "complete": false,
+  "utc": "2026-12-01T18:23:24+00:00",
+  "complete": true,
   "catalogs": [
    {
     "name": "Alba",
     "pages_complete": 7,
     "partial": [],
-    "failed": [
-     8
-    ],
-    "closed": false
+    "failed": [],
+    "closed": true
    },
    {
     "name": "Alba Editorial",
@@ -55692,11 +55694,11 @@
     "closed": true
    }
   ],
-  "products": 382,
+  "products": 383,
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-12-01T14:41:25+00:00",
+ "last_complete_catalog_utc": "2026-12-01T18:23:24+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
@@ -55874,6 +55876,7 @@
    "https://www.buscalibre.com.mx/libro-mary-barton/9788484287162/p/6990563",
    "https://www.buscalibre.com.mx/libro-maternidad-y-creacion/9788490656785/p/53080363",
    "https://www.buscalibre.com.mx/libro-mejor-cocina-rapida-ofertas-altorrey/9788489592247/p/54636749",
+   "https://www.buscalibre.com.mx/libro-memorias-de-la-casa-muerta/9788484280767/p/1021962",
    "https://www.buscalibre.com.mx/libro-memorias-del-subsuelo/9788490659519/p/54483444",
    "https://www.buscalibre.com.mx/libro-mi-pequeno-gran-diario/9788490656938/p/52787537",
    "https://www.buscalibre.com.mx/libro-middlemarch/9788484280194/p/3313878",
@@ -55942,7 +55945,6 @@
    "https://www.buscalibre.com.mx/libro-pequeno-grande-martin-luther-king/9788490656396/p/52325647",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-muhammad-ali/9788490654804/p/50752858",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-pablo-picasso-44-pequena-grande/9788490658543/p/53951314",
-   "https://www.buscalibre.com.mx/libro-pequeno-grande-pele/9788490659922/p/54633605",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-rafa-nadal/9788411780247/p/55728392",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-rudolf-nureiev-27/9788490655702/p/51622323",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-salvador-dali/9788411780735/p/57031303",
