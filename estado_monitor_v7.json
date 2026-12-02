@@ -57186,15 +57186,17 @@
   "github": "2026-12-02"
  },
  "last_scan": {
-  "utc": "2026-12-02T13:39:07+00:00",
-  "complete": true,
+  "utc": "2026-12-02T15:09:19+00:00",
+  "complete": false,
   "catalogs": [
    {
     "name": "Alba",
     "pages_complete": 7,
     "partial": [],
-    "failed": [],
-    "closed": true
+    "failed": [
+     8
+    ],
+    "closed": false
    },
    {
     "name": "Alba Editorial",
@@ -57218,7 +57220,7 @@
     "closed": true
    }
   ],
-  "products": 381,
+  "products": 382,
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
