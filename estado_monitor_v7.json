@@ -1120,7 +1120,7 @@
     },
     "2026-12-04": {
      "min": "1600.00",
-     "max": "1600.00"
+     "max": "2109.86"
     }
    }
   },
@@ -2523,7 +2523,7 @@
      "max": "835.40"
     },
     "2026-12-04": {
-     "min": "835.40",
+     "min": "826.60",
      "max": "835.40"
     }
    }
@@ -6347,7 +6347,7 @@
      "max": "638.60"
     },
     "2026-12-04": {
-     "min": "638.60",
+     "min": "633.01",
      "max": "638.60"
     }
    }
@@ -28611,7 +28611,7 @@
      "max": "570.16"
     },
     "2026-12-04": {
-     "min": "570.16",
+     "min": "565.13",
      "max": "570.16"
     }
    }
@@ -32055,7 +32055,7 @@
      "max": "570.16"
     },
     "2026-12-04": {
-     "min": "570.16",
+     "min": "565.13",
      "max": "570.16"
     }
    }
@@ -32435,7 +32435,7 @@
      "max": "570.16"
     },
     "2026-12-04": {
-     "min": "570.16",
+     "min": "565.13",
      "max": "570.16"
     }
    }
@@ -35979,7 +35979,7 @@
      "max": "570.16"
     },
     "2026-12-04": {
-     "min": "570.16",
+     "min": "565.13",
      "max": "570.16"
     }
    }
@@ -37851,7 +37851,7 @@
      "max": "570.16"
     },
     "2026-12-04": {
-     "min": "570.16",
+     "min": "565.13",
      "max": "570.16"
     }
    }
@@ -38715,7 +38715,7 @@
      "max": "570.16"
     },
     "2026-12-04": {
-     "min": "570.16",
+     "min": "565.13",
      "max": "570.16"
     }
    }
@@ -43399,7 +43399,7 @@
      "max": "646.84"
     },
     "2026-12-04": {
-     "min": "646.84",
+     "min": "640.55",
      "max": "646.84"
     }
    }
@@ -49815,7 +49815,7 @@
      "max": "1925.58"
     },
     "2026-12-04": {
-     "min": "1925.58",
+     "min": "1925.26",
      "max": "1925.58"
     }
    }
@@ -51179,7 +51179,7 @@
      "max": "2973.81"
     },
     "2026-12-04": {
-     "min": "2973.81",
+     "min": "1925.26",
      "max": "2973.81"
     }
    }
@@ -60179,7 +60179,7 @@
      "max": "1414.96"
     },
     "2026-12-04": {
-     "min": "1414.96",
+     "min": "932.82",
      "max": "1414.96"
     }
    }
@@ -60230,17 +60230,15 @@
   "github": "2026-12-04"
  },
  "last_scan": {
-  "utc": "2026-12-04T10:07:38+00:00",
-  "complete": false,
+  "utc": "2026-12-04T10:23:01+00:00",
+  "complete": true,
   "catalogs": [
    {
     "name": "Alba",
     "pages_complete": 7,
     "partial": [],
-    "failed": [
-     8
-    ],
-    "closed": false
+    "failed": [],
+    "closed": true
    },
    {
     "name": "Alba Editorial",
@@ -60268,7 +60266,7 @@
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-12-04T07:36:07+00:00",
+ "last_complete_catalog_utc": "2026-12-04T10:23:01+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
@@ -60513,6 +60511,7 @@
    "https://www.buscalibre.com.mx/libro-pequeno-grande-martin-luther-king/9788490656396/p/52325647",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-muhammad-ali/9788490654804/p/50752858",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-pablo-picasso-44-pequena-grande/9788490658543/p/53951314",
+   "https://www.buscalibre.com.mx/libro-pequeno-grande-pele/9788490659922/p/54633605",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-rafa-nadal/9788411780247/p/55728392",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-rudolf-nureiev-27/9788490655702/p/51622323",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-salvador-dali/9788411780735/p/57031303",
@@ -60523,7 +60522,6 @@
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-en-el-deporte/9788490651438/p/46979213",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-el-planeta/9788490652008/p/47387589",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-la-ciencia/9788490654330/p/50151564",
-   "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-la-libertad-de-expresion/9788490653081/p/48181948",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-la-tolerancia/9788490652374/p/47808054",
    "https://www.buscalibre.com.mx/libro-petit-gran-alan-turing/9788490657447/p/53195930",
    "https://www.buscalibre.com.mx/libro-petit-gran-bob-dylan/9788490656532/p/52458800",
