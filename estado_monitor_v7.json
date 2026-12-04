@@ -3203,7 +3203,7 @@
      "max": "1137.16"
     },
     "2026-12-04": {
-     "min": "1137.16",
+     "min": "454.86",
      "max": "1137.16"
     }
    }
@@ -60238,7 +60238,7 @@
   "github": "2026-12-04"
  },
  "last_scan": {
-  "utc": "2026-12-04T21:36:44+00:00",
+  "utc": "2026-12-04T23:10:08+00:00",
   "complete": true,
   "catalogs": [
    {
@@ -60274,7 +60274,7 @@
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-12-04T21:36:44+00:00",
+ "last_complete_catalog_utc": "2026-12-04T23:10:08+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
@@ -60362,6 +60362,7 @@
    "https://www.buscalibre.com.mx/libro-el-origen-de-las-especies-tapa-dura/9788495921673/p/54473220",
    "https://www.buscalibre.com.mx/libro-el-pequeno-circo-de-asno-y-camello/9788490651759/p/47256219",
    "https://www.buscalibre.com.mx/libro-el-pequeno-dombey-y-otras-adaptaciones-de-novelas-para-leer-en-publico/9788490656952/p/52803145",
+   "https://www.buscalibre.com.mx/libro-el-profeta/9788492143108/p/50596232",
    "https://www.buscalibre.com.mx/libro-el-puente-de-alexander/9788490655252/p/51433944",
    "https://www.buscalibre.com.mx/libro-el-quadre-infantil-ilustrado/9788490653470/p/48975636",
    "https://www.buscalibre.com.mx/libro-el-vent-de-marc/9788490653982/p/49893166",
@@ -60442,7 +60443,6 @@
    "https://www.buscalibre.com.mx/libro-los-embajadores/9788490658680/p/54144543",
    "https://www.buscalibre.com.mx/libro-los-hermanos-karamazov/9788484289210/p/36720173",
    "https://www.buscalibre.com.mx/libro-los-libros-de-cuentos/9788484282891/p/3347210",
-   "https://www.buscalibre.com.mx/libro-los-origenes-de-roma-en-papel/9788496617339/p/48528020",
    "https://www.buscalibre.com.mx/libro-los-otros-sherlocks-holmes-1892-1944-antologia-clxi-alba-clasica/9788490658321/p/53977974",
    "https://www.buscalibre.com.mx/libro-los-premios-de-la-gente/9788490654675/p/51338958",
    "https://www.buscalibre.com.mx/libro-los-problemas-de-jirafa-infantil-ilustrado/9788490655290/p/51475471",
