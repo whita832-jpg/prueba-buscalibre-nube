@@ -60230,15 +60230,17 @@
   "github": "2026-12-04"
  },
  "last_scan": {
-  "utc": "2026-12-04T13:31:49+00:00",
-  "complete": true,
+  "utc": "2026-12-04T15:42:33+00:00",
+  "complete": false,
   "catalogs": [
    {
     "name": "Alba",
     "pages_complete": 7,
     "partial": [],
-    "failed": [],
-    "closed": true
+    "failed": [
+     8
+    ],
+    "closed": false
    },
    {
     "name": "Alba Editorial",
@@ -60262,7 +60264,7 @@
     "closed": true
    }
   ],
-  "products": 380,
+  "products": 381,
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
