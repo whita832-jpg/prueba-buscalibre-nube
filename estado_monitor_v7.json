@@ -5108,7 +5108,7 @@
     },
     "2026-12-04": {
      "min": "1363.65",
-     "max": "1363.65"
+     "max": "1369.19"
     }
    }
   },
@@ -13784,7 +13784,7 @@
     },
     "2026-12-04": {
      "min": "598.07",
-     "max": "598.07"
+     "max": "603.60"
     }
    }
   },
@@ -16260,7 +16260,7 @@
     },
     "2026-12-04": {
      "min": "672.50",
-     "max": "672.50"
+     "max": "678.04"
     }
    }
   },
@@ -24700,7 +24700,7 @@
     },
     "2026-12-04": {
      "min": "778.83",
-     "max": "778.83"
+     "max": "784.37"
     }
    }
   },
@@ -25060,7 +25060,7 @@
     },
     "2026-12-04": {
      "min": "560.85",
-     "max": "560.85"
+     "max": "566.39"
     }
    }
   },
@@ -25408,7 +25408,7 @@
     },
     "2026-12-04": {
      "min": "725.67",
-     "max": "725.67"
+     "max": "731.20"
     }
    }
   },
@@ -31776,7 +31776,7 @@
     },
     "2026-12-04": {
      "min": "672.50",
-     "max": "672.50"
+     "max": "678.04"
     }
    }
   },
@@ -34804,7 +34804,7 @@
     },
     "2026-12-04": {
      "min": "587.43",
-     "max": "587.43"
+     "max": "592.97"
     }
    }
   },
@@ -37028,7 +37028,7 @@
     },
     "2026-12-04": {
      "min": "635.28",
-     "max": "635.28"
+     "max": "640.82"
     }
    }
   },
@@ -39088,7 +39088,7 @@
     },
     "2026-12-04": {
      "min": "619.33",
-     "max": "619.33"
+     "max": "624.87"
     }
    }
   },
@@ -40640,7 +40640,7 @@
     },
     "2026-12-04": {
      "min": "757.56",
-     "max": "757.56"
+     "max": "763.10"
     }
    }
   },
@@ -47808,7 +47808,7 @@
     },
     "2026-12-04": {
      "min": "414.31",
-     "max": "414.31"
+     "max": "662.55"
     }
    }
   },
@@ -60238,7 +60238,7 @@
   "github": "2026-12-04"
  },
  "last_scan": {
-  "utc": "2026-12-04T19:15:53+00:00",
+  "utc": "2026-12-04T21:05:18+00:00",
   "complete": true,
   "catalogs": [
    {
@@ -60274,7 +60274,7 @@
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-12-04T19:15:53+00:00",
+ "last_complete_catalog_utc": "2026-12-04T21:05:18+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
@@ -60362,7 +60362,6 @@
    "https://www.buscalibre.com.mx/libro-el-origen-de-las-especies-tapa-dura/9788495921673/p/54473220",
    "https://www.buscalibre.com.mx/libro-el-pequeno-circo-de-asno-y-camello/9788490651759/p/47256219",
    "https://www.buscalibre.com.mx/libro-el-pequeno-dombey-y-otras-adaptaciones-de-novelas-para-leer-en-publico/9788490656952/p/52803145",
-   "https://www.buscalibre.com.mx/libro-el-profeta/9788492143108/p/50596232",
    "https://www.buscalibre.com.mx/libro-el-puente-de-alexander/9788490655252/p/51433944",
    "https://www.buscalibre.com.mx/libro-el-quadre-infantil-ilustrado/9788490653470/p/48975636",
    "https://www.buscalibre.com.mx/libro-el-vent-de-marc/9788490653982/p/49893166",
