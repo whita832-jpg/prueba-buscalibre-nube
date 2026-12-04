@@ -887,7 +887,7 @@
      "max": "538.13"
     },
     "2026-12-04": {
-     "min": "538.13",
+     "min": "457.87",
      "max": "538.13"
     }
    }
@@ -2283,7 +2283,7 @@
      "max": "715.00"
     },
     "2026-12-04": {
-     "min": "715.00",
+     "min": "469.00",
      "max": "715.00"
     }
    }
@@ -2755,7 +2755,7 @@
      "max": "940.17"
     },
     "2026-12-04": {
-     "min": "940.17",
+     "min": "926.79",
      "max": "940.17"
     }
    }
@@ -4387,7 +4387,7 @@
      "max": "1031.81"
     },
     "2026-12-04": {
-     "min": "1031.81",
+     "min": "1019.87",
      "max": "1031.81"
     }
    }
@@ -50367,7 +50367,7 @@
      "max": "1113.52"
     },
     "2026-12-04": {
-     "min": "1113.52",
+     "min": "988.96",
      "max": "1113.52"
     }
    }
@@ -60223,6 +60223,14 @@
      "max": "1414.96"
     }
    }
+  },
+  "https://www.buscalibre.com.mx/libro-el-libro-de-los-guisos-de-oro/9788495921093/p/55689548": {
+   "days": {
+    "2026-12-04": {
+     "min": "533.70",
+     "max": "533.70"
+    }
+   }
   }
  },
  "alerted": {},
@@ -60230,17 +60238,15 @@
   "github": "2026-12-04"
  },
  "last_scan": {
-  "utc": "2026-12-04T16:40:32+00:00",
-  "complete": false,
+  "utc": "2026-12-04T17:41:59+00:00",
+  "complete": true,
   "catalogs": [
    {
     "name": "Alba",
     "pages_complete": 7,
     "partial": [],
-    "failed": [
-     8
-    ],
-    "closed": false
+    "failed": [],
+    "closed": true
    },
    {
     "name": "Alba Editorial",
@@ -60268,7 +60274,7 @@
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-12-04T13:31:49+00:00",
+ "last_complete_catalog_utc": "2026-12-04T17:41:59+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
@@ -60347,6 +60353,7 @@
    "https://www.buscalibre.com.mx/libro-el-kamasutra/9788489715615/p/1449640",
    "https://www.buscalibre.com.mx/libro-el-libro-de-la-tierra/9788490659700/p/54556211",
    "https://www.buscalibre.com.mx/libro-el-libro-de-las-brujas-casos-de-brujeria-en-inglaterra-y-en-las-colonias-norteamericanas-1582-1813/9788490652244/p/47562131",
+   "https://www.buscalibre.com.mx/libro-el-libro-de-los-guisos-de-oro/9788495921093/p/55689548",
    "https://www.buscalibre.com.mx/libro-el-libro-de-los-oficios-perdidos/9788411782593/p/67182969",
    "https://www.buscalibre.com.mx/libro-el-libro-de-oro-de-la-cocina-espanola/9788495921208/p/55021709",
    "https://www.buscalibre.com.mx/libro-el-llibre-dels-oficis-perduts/9788411782609/p/67182970",
