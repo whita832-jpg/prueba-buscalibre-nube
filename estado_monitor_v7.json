@@ -356,7 +356,7 @@
     },
     "2026-12-05": {
      "min": "619.18",
-     "max": "619.18"
+     "max": "814.97"
     }
    }
   },
@@ -61762,7 +61762,7 @@
   "github": "2026-12-05"
  },
  "last_scan": {
-  "utc": "2026-12-05T23:37:13+00:00",
+  "utc": "2026-12-06T01:04:53+00:00",
   "complete": true,
   "catalogs": [
    {
@@ -61798,7 +61798,7 @@
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-12-05T23:37:13+00:00",
+ "last_complete_catalog_utc": "2026-12-06T01:04:53+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
@@ -62050,7 +62050,6 @@
    "https://www.buscalibre.com.mx/libro-pequeno-grande-salvador-dali/9788411780735/p/57031303",
    "https://www.buscalibre.com.mx/libro-pequeno-grande-stephen-hawking/9788490654828/p/50752856",
    "https://www.buscalibre.com.mx/libro-pequeno/9788411781978/p/64612114",
-   "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-contra-la-discriminacion/9788490651421/p/46979209",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-en-el-arte/9788490656860/p/53003315",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-en-el-deporte/9788490651438/p/46979213",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-el-planeta/9788490652008/p/47387589",
@@ -62094,6 +62093,7 @@
    "https://www.buscalibre.com.mx/libro-petita-gran-harriet-tubman/9788490654323/p/50197858",
    "https://www.buscalibre.com.mx/libro-petita-gran-jane-austen/9788490653883/p/49693464",
    "https://www.buscalibre.com.mx/libro-petita-gran-jane-goodall/9788490655108/p/51123325",
+   "https://www.buscalibre.com.mx/libro-petita-gran-josephine-baker/9788490655214/p/51379099",
    "https://www.buscalibre.com.mx/libro-petita-gran-louise-bourgeois/9788490657744/p/53273165",
    "https://www.buscalibre.com.mx/libro-petita-gran-mary-shelley/9788490656044/p/52023543",
    "https://www.buscalibre.com.mx/libro-petita-gran-pina-bausch/9788490657980/p/53599224",
