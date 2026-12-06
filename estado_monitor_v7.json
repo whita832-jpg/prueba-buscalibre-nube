@@ -51228,7 +51228,7 @@
     },
     "2026-12-06": {
      "min": "799.57",
-     "max": "799.57"
+     "max": "831.00"
     }
    }
   },
@@ -63286,7 +63286,7 @@
   "github": "2026-12-06"
  },
  "last_scan": {
-  "utc": "2026-12-06T16:37:18+00:00",
+  "utc": "2026-12-06T18:00:16+00:00",
   "complete": true,
   "catalogs": [
    {
@@ -63322,7 +63322,7 @@
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-12-06T16:37:18+00:00",
+ "last_complete_catalog_utc": "2026-12-06T18:00:16+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
