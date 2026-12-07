@@ -3156,7 +3156,7 @@
     },
     "2026-12-06": {
      "min": "975.00",
-     "max": "975.00"
+     "max": "1218.83"
     }
    }
   },
@@ -6616,7 +6616,7 @@
     },
     "2026-12-06": {
      "min": "681.41",
-     "max": "687.09"
+     "max": "720.09"
     }
    }
   },
@@ -43840,7 +43840,7 @@
     },
     "2026-12-06": {
      "min": "554.85",
-     "max": "554.85"
+     "max": "560.39"
     }
    }
   },
@@ -63286,7 +63286,7 @@
   "github": "2026-12-06"
  },
  "last_scan": {
-  "utc": "2026-12-07T02:33:08+00:00",
+  "utc": "2026-12-07T04:12:06+00:00",
   "complete": true,
   "catalogs": [
    {
@@ -63318,11 +63318,11 @@
     "closed": true
    }
   ],
-  "products": 381,
+  "products": 380,
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
- "last_complete_catalog_utc": "2026-12-07T02:33:08+00:00",
+ "last_complete_catalog_utc": "2026-12-07T04:12:06+00:00",
  "last_complete_catalog_urls": {
   "Alba": [
    "https://www.buscalibre.com.mx/libro-a-contrapelo/9788411781442/p/63783469",
@@ -63509,7 +63509,6 @@
    "https://www.buscalibre.com.mx/libro-mujercitas-tapa-dura/9788412188875/p/54898613",
    "https://www.buscalibre.com.mx/libro-mundo-y-nina-mariposa/9788490652367/p/47862674",
    "https://www.buscalibre.com.mx/libro-nacionalismo-vasco-el/9788495921789/p/3350132",
-   "https://www.buscalibre.com.mx/libro-narraciones-completas/9788489846661/p/3307682",
    "https://www.buscalibre.com.mx/libro-narraciones-y-esbozos/9788484285595/p/3421010",
    "https://www.buscalibre.com.mx/libro-ninos-a-la-cocina-80-recetas-dulces-para-disfrutar-cocinando-con-ninos-de-todas-las-edades-minus/9788484285588/p/4151247",
    "https://www.buscalibre.com.mx/libro-no-mama-no/9788490653098/p/48300233",
@@ -63579,6 +63578,7 @@
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-en-el-deporte/9788490651438/p/46979213",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-el-planeta/9788490652008/p/47387589",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-la-ciencia/9788490654330/p/50151564",
+   "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-la-libertad-de-expresion/9788490653081/p/48181948",
    "https://www.buscalibre.com.mx/libro-pequenos-grandes-gestos-por-la-tolerancia/9788490652374/p/47808054",
    "https://www.buscalibre.com.mx/libro-petit-gran-alan-turing/9788490657447/p/53195930",
    "https://www.buscalibre.com.mx/libro-petit-gran-bob-dylan/9788490656532/p/52458800",
