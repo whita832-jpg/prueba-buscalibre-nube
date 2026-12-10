@@ -69366,39 +69366,47 @@
   "github": "2026-12-10"
  },
  "last_scan": {
-  "utc": "2026-12-10T16:10:48+00:00",
-  "complete": true,
+  "utc": "2026-12-10T16:44:59+00:00",
+  "complete": false,
   "catalogs": [
    {
     "name": "Alba",
-    "pages_complete": 7,
+    "pages_complete": 0,
     "partial": [],
-    "failed": [],
-    "closed": true
+    "failed": [
+     1
+    ],
+    "closed": false
    },
    {
     "name": "Alba Editorial",
-    "pages_complete": 1,
+    "pages_complete": 0,
     "partial": [],
-    "failed": [],
-    "closed": true
+    "failed": [
+     1
+    ],
+    "closed": false
    },
    {
     "name": "Acantilado",
-    "pages_complete": 1,
+    "pages_complete": 0,
     "partial": [],
-    "failed": [],
-    "closed": true
+    "failed": [
+     1
+    ],
+    "closed": false
    },
    {
     "name": "El Acantilado",
-    "pages_complete": 1,
+    "pages_complete": 0,
     "partial": [],
-    "failed": [],
-    "closed": true
+    "failed": [
+     1
+    ],
+    "closed": false
    }
   ],
-  "products": 380,
+  "products": 0,
   "candidates": 0
  },
  "last_failure_notice_day": "2026-11-07",
